@@ -1,0 +1,144 @@
+/* seleccion-modulo | seleccion-modulo-auxiliar */
+
+.seleccion-modulo-otras {
+    text-align: left;
+    margin: 0 100px;
+}
+@media screen and (min-width: 900px) {
+
+    .seleccion-modulo-otras {
+        /* A partir de 768px los márgenes se manejan con .grid-contenedor-body */
+        margin: 0 150px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+
+    .seleccion-modulo-otras {
+        /* A partir de 768px los márgenes se manejan con .grid-contenedor-body */
+    margin: 0 100px;
+    max-width: 1170px; /* O el ancho que usas para los módulos */
+    width: 100%;
+    padding: 0 30px; /* Para que no pegue a los bordes */
+    margin: 0 auto; /* Por si acaso */
+  }
+}
+
+
+
+/* -> seleccion-modulo | seleccion-modulo-auxiliar */
+
+
+/* navegacion-modulos | navegacion-modulos-auxiliar */
+
+.navegacion-modulos-otras {
+    margin: 0 20px 50px 20px;
+}
+
+@media screen and (min-width: 768px) {
+
+    .navegacion-modulos-otras {
+        /* A partir de 768px los márgenes left y right se manejan con .grid-contenedor-body */
+        margin: 0 0 50px 0;
+    }
+}
+
+.grid-contenedor-navegacion-modulos-otras {
+    justify-content: center;
+}
+
+@media screen and (min-width: 992px) {
+
+    .grid-contenedor-navegacion-modulos-otras {
+        max-width: 1170px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+}
+
+
+.modulo {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    border: 0.063rem solid 1px;
+    border-radius: 0.625rem;
+    transition: .3s box-shadow ease, .3s transform ease;
+}
+
+.modulo:hover {
+    box-shadow: 0 .1rem 1rem rgba (0, 0, 0, 0.1);
+}
+
+.modulo div {
+    z-index: 2;
+}
+
+.contenedor-modulo {
+    width: 322px;
+    /* height: 431px; */
+    /* 229px + 5px + 5px + 52px + 5px + 5px + 120px + 10px */
+    border-radius: 0.625rem;
+    background-color: #f6f8f9;
+}
+
+.grid-contenedor-modulo {
+    height: 100%;
+}
+
+.imagen-modulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagen-modulo img {
+    width: 320px;
+    /* width en .grid-contenedor-navegacion-modulos-auxiliar - 2px del margen */
+    height: auto;
+    /* 229px */
+    border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.titulo-modulo {
+    height: 52px;
+    color: #1470d8;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.688rem;
+    text-decoration: underline;
+    text-align: start;
+    margin: 10px 15px 0 15px;
+}
+
+@media screen and (min-width: 768px) {
+    .titulo-modulo {
+        font-size: 17px;
+    }
+}
+
+.titulo-modulo:hover {
+    color: #047afe;
+}
+
+
+.titulo-modulo p {
+    margin: auto;
+}
+
+.descripcion-modulo {
+    height: 80px;
+    color: #212529;
+    font-size: 17px;
+    line-height: 1.5rem;
+    text-align: start;
+    margin: 5px 15px 10px 15px;
+}
+
+@media screen and (min-width: 768px) {
+    .descripcion-modulo {
+        font-size: 17px;
+    }
+}
+
+/* -> navegacion-modulos | navegacion-modulos-auxiliar */

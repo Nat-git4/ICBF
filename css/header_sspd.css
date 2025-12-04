@@ -1,0 +1,453 @@
+ /* franja-gov-co-header */
+
+ li {
+   background-color: #1e92c4;
+   color: #727272;
+ }
+
+ li:hover {
+   background-color: #ffcc02;
+   color: #ffcc02;
+ }
+
+ .franja-azul-header {
+   height: 33px;
+   background-color: #36c;
+   ;
+ }
+
+ @media screen and (min-width: 576px) {
+   .franja-azul-header {
+     height: 43px;
+   }
+ }
+
+ .contenedor-logo-gov {
+   height: 100%;
+ }
+
+ .grid-contenedor-logo-gov {
+   height: 100%;
+ }
+
+ .izquierda-franja-azul-header {
+   display: none;
+ }
+
+ .centro-franja-azul-header {
+   height: 100%;
+   margin: 0 0;
+ }
+
+ @media screen and (min-width: 768px) {
+   .centro-franja-azul-header {
+     margin: 0 30px 0;
+   }
+ }
+
+ @media screen and (min-width: 1200px) {
+   .centro-franja-azul-header {
+     margin: 0;
+   }
+ }
+
+ .centro-franja-azul-header {
+   display: block;
+ }
+
+ .contenedor-logo-gov {
+   height: 50px;
+ }
+
+
+ .grid-contenedor-logo-gov {
+   display: flex;
+   height: 90%;
+   align-items: center;
+ }
+
+ .logo-gov-header {
+   display: flex;
+   justify-self: flex-start;
+ }
+
+ .logo-gov-header img {
+   display: block;
+   width: auto;
+   height: 27px;
+   align-items: center;
+ }
+
+
+ /* panel-logo-potencia */
+
+ .panel-logo-icbf {
+   display: flex;
+   width: 100%;
+   align-self: center;
+   justify-content: center;
+ }
+
+ .logo-icbf {
+   cursor: pointer;
+ }
+
+ .logo-icbf a {
+   display: flex;
+ }
+
+ .logo-icbf img {
+   width: auto;
+   min-height: 40px;
+   max-height: 67px;
+ }
+
+ @media screen and (min-width: 576px) {
+   .logo-icbf img {
+     width: 160px;
+     height: auto;
+   }
+ }
+
+ /* -> panel-logo-potencia */
+
+
+ /* panel-logo-entidad */
+
+ .panel-logo-entidad {
+   display: flex;
+   width: 100%;
+   align-self: center;
+ }
+
+ .logo-entidad {
+   display: flex;
+ }
+
+ .logo-entidad a {
+   display: flex;
+ }
+
+ .logo-entidad img {
+   width: 69px;
+   height: 66.81px;
+   align-self: center;
+   justify-content: center;
+ }
+
+ /* -> panel-logo-entidad */
+
+ .titulo-bienestar {
+   display: flex;
+   padding-left: 30px;
+   align-self: center;
+   justify-content: center;
+ }
+
+ .titulo-bienestar a:visited {
+   color: #333;
+ }
+
+ .titulo-bienestar a:hover .titulo-bienestar a:focus {
+   color: #bec8f7;
+   text-decoration: underline;
+ }
+
+
+ .titulo-bienestar-texto img {
+   width: 100px;
+   height: auto;
+   align-self: center;
+ }
+
+
+
+ /* franja-menu-institucional */
+
+ .franja-menu {
+   min-height: 72 * 1;
+   background-color: #ffff;
+   font-family: 'Work Sans', sans-serif;
+   border-top: solid 2px gainsboro;
+   border-bottom: solid 2px gainsboro;
+ }
+
+ @media screen and (min-width: 1200px) {
+
+   /* A partir de 1200px los bordes se muestran en .menu-institucional */
+   .franja-menu {
+     border: none;
+   }
+ }
+
+ .contenedor-franja-menu {
+   height: 100%;
+ }
+
+ .grid-contendeor-franja-menu {
+   height: 100%;
+ }
+
+ .izquierda-panel-franja-menu {
+   display: none;
+ }
+
+ .centro-panel-franja-menu {
+   display: flex;
+   height: 100%;
+   align-items: center;
+   margin: 0 30px 0 30px;
+ }
+
+ @media screen and (min-width: 768px) {
+   .centro-panel-franja-menul {
+     margin: 0 30px 0 30px;
+   }
+ }
+
+ @media screen and (min-width: 1070px) {
+   .centro-panel-franja-menu {
+     margin: 0 30px 0 30px;
+   }
+ }
+
+ @media screen and (min-width: 1200px) {
+   .centro-panel-franja-menu {
+     margin: 0;
+   }
+ }
+
+ .derecha-panel-franja-menu {
+   display: none;
+ }
+
+ .contenedor-menu {
+   width: 100%;
+   height: 100%;
+ }
+
+ @media screen and (min-width: 1200px) {
+
+   /* Para menos de 1200px los bordes se muestran en .franja-menu-institucional */
+   .contenedor-menu {
+     border-top: solid 2px gainsboro;
+     border-bottom: solid 2px gainsboro;
+   }
+ }
+
+ .contenedor-menu {
+   height: 100%;
+ }
+
+ .grid-contenedor-menu {
+   display: flex;
+   height: 100%;
+   align-items: center;
+ }
+
+ .menu-horizontal-franja-menu {
+   display: none;
+ }
+
+ @media screen and (min-width: 1070px) {
+   .menu-horizontal-franja-menu {
+     display: block;
+     overflow: hidden;
+     text-align: left;
+   }
+ }
+
+ .menu-horizontal-franja-menu ul {
+   display: flex;
+   align-items: center;
+   margin-bottom: 0;
+ }
+
+ .menu-horizontal-franja-menu li {
+   display: inline-flex;
+   height: 72 * 1;
+   color: #727272;
+   background-color: #ffffff;
+   font-size: 14px;
+   font-weight: 400;
+   line-height: 18px;
+   align-items: center;
+   padding: 0 10px 0 10px;
+ }
+
+ .menu-horizontal-franja-menu li.menu-horizontal-opcion-activa,
+ .menu-horizontal-franja-menu li.menu-horizontal-opcion-activa:hover {
+   color: #000;
+   background-color: #ffcc02;
+ }
+
+ .menu-horizontal-franja-menu li a {
+   display: inline-block;
+   text-align: center;
+   color: #333;
+   /* o el color que tú prefieras */
+   text-decoration: none;
+ }
+
+ .menu-horizontal-franja-menu li a:visited {
+   color: #333;
+ }
+
+ .menu-horizontal-franja-menu li a:hover,
+ .menu-horizontal-franja-menu li a:focus {
+   color: #0e4997;
+   text-decoration: underline;
+ }
+
+
+ /* Cuando la ventana es de menos de 768 pixeles de ancho, esconde todos los enlaces. */
+ /* Muestra el enlace que al oprimirlo abre y cierra el menú superior (.icon) */
+ .icon-menu-franja-menu {
+   position: relative;
+   display: inline-flex;
+   height: 72px;
+   color: #333;
+   font-size: 14px;
+   font-weight: 600;
+   align-items: center;
+   justify-self: flex-end;
+   cursor: pointer;
+ }
+
+ @media screen and (min-width: 1070px) {
+   .icon-menu-franja-menu {
+     display: none;
+   }
+ }
+
+ .logo-menu-franja-menu {
+   width: 33px;
+   background-color: #ffff;
+   border-radius: .3rem;
+   border: 1px solid #ccc;
+   align-self: center;
+   transition: all .15s;
+   transition-timing-function: ease;
+   transition: .3s box-shadow ease, .3s transform ease;
+ }
+
+ .logo-menu-franja-menu:hover {
+   background-color: #e6e5e5;
+   border: 1px solid #adadad;
+ }
+
+ .logo-menu-franja-menu:focus {
+   background-color: #ccc;
+   border: 1px solid #adadad;
+ }
+
+ .logo-menu-franja-menu:active {
+   outline: 0;
+   background-color: #e6e6e5;
+   border: 1px solid #e6e6e5;
+   box-shadow: inset 0 3px 5px rgba(0, 0, 0, .125)
+ }
+
+
+ @media screen and (min-width: 1070px) {
+   .menu-vertical-franja-menu-institucional {
+     display: none;
+   }
+ }
+
+ /* Estilo de las opciones del menú */
+ .menu-vertical-franja a {
+   display: block;
+   color: #727272;
+   background-color: #e6f0fd;
+   border-top: 1px;
+   padding: 12px 12px;
+   text-decoration: none;
+   font-size: 14px;
+   font-weight: 500;
+   line-height: 18px;
+ }
+
+ .menu-vertical-franja-menu a.menu-vertical-opcion-activa {
+   color: black;
+   background-color: #ffcc02;
+ }
+
+ @media screen and (min-width: 768px) {
+   .menu-vertical-franja-menu a {
+     padding: 12px 16px;
+     font-size: 15px;
+   }
+ }
+
+ /* Cambia el color de las opciones del menú cuando pasa el mouse */
+ .menu-vertical-franja-menu a:hover {
+   color: black;
+   background-color: #ffcc02;
+   text-decoration: none;
+ }
+
+ .menu-vertical-franja-menu a:focus {
+   color: black;
+ }
+
+
+ /* -> franja-menu */
+
+ .contenedor-sub,
+ .contenedor-subs-auxiliar {
+   display: flex;
+   font-size: 14px * 1px;
+   font-weight: 400;
+ }
+
+ .contenedor-sub-inicio a::after {
+   content: "";
+   display: inline-block;
+   vertical-align: middle;
+   width: 10px;
+   height: 10px;
+   background: none;
+   background-size: contain;
+   margin: 0 10px;
+ }
+
+ .menu-vertical-franja-menu {
+   display: none;
+   position: absolute;
+   top: 100%;
+   /* justo debajo del botón */
+   left: 0;
+   background-color: #ffffff;
+   border: 1px solid #ddd;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+   padding: 1em;
+   width: 280px;
+   border-radius: 8px;
+   z-index: 100;
+ }
+
+ .menu-vertical-franja-menu.activo {
+   display: block;
+ }
+
+
+ .menu-vertical-franja-menu a {
+   display: block;
+   padding: 10px 15px;
+   margin-bottom: 5px;
+   font-size: 15px;
+   color: #333;
+   text-decoration: none;
+   border-radius: 4px;
+   transition: background-color 0.2s ease;
+ }
+
+ .menu-vertical-franja-menu a:hover {
+   background-color: #f0f0f0;
+   color: #1470d8;
+ }
+
+ .franja-menu {
+   position: relative;
+ }

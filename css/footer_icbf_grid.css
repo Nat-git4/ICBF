@@ -1,0 +1,143 @@
+/* grid-contenedor-footer */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "franja-AJ"
+                         "franja-informacion";
+  }
+
+  .franja-AJ {
+    grid-area: franja-AJ;
+  }
+
+  .franja-informacion {
+    grid-area: franja-informacion;
+  }
+
+}
+
+
+/* grid-contenedor-franja-informacion */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-franja-informacion {
+    display: grid;
+    grid-template-columns: 0 1fr 0;
+    grid-template-areas: "izquierda-panel-franja-informacion centro-franja-informacion derecha-panel-franja-informacion";
+  }
+
+  @media screen and (min-width: 1200px) { 
+    .grid-contenedor-franja-informacion {
+      grid-template-columns: 1fr 1140px 1fr;
+    }
+  }
+
+  .centro-franja-informacion {
+    grid-area: centro-franja-informacion;
+  }
+
+  .izquierda-panel-franja-informacion {
+    grid-area: izquierda-panel-franja-informacion;
+  }
+
+  .derecha-panel-franja-informacion {
+    grid-area: derecha-panel-franja-informacion;
+  }
+}
+
+/* -> grid-contenedor-franja-informacion */
+
+
+/* grid-contenedor-informacion-institucional */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-informacion-institucional {
+    display: grid;
+    row-gap: 20px;
+    grid-template-columns: 1fr;
+    grid-template-areas: "logos-footer"
+                         "institucional-footer"
+                         "contacto-footer"
+                         "canal-de-denuncias";
+  }
+  
+  @media screen and (min-width: 992px) {
+    .grid-contenedor-informacion-institucional {
+      grid-template-columns: 1fr 1fr; 
+      grid-template-areas: "logos-footer logos-footer"
+                           "institucional-footer institucional-footer"
+                           "contacto-footer canal-de-denuncias";
+    }
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-informacion-institucional {
+      grid-template-columns: 0.3fr 0.8fr 0.9fr 1fr; 
+      grid-template-areas: "logos-footer institucional-footer contacto-footer canal-de-denuncias";
+    }
+  }
+
+  @media screen and (min-width: 1400px) {
+
+    .xxxgrid-contenedor-informacion-institucional {
+      grid-template-columns: auto 460px 455px auto; 
+      grid-template-areas: "logos-footer institucional-footer contacto-footer canal-de-denuncias";
+    }
+  }
+
+  .logos-footer {
+    grid-area: logos-footer;
+  }
+
+  .institucional-footer {
+    grid-area: institucional-footer;
+  }
+
+  .contacto-footer {
+    grid-area: contacto-footer;
+  }
+  
+  .canal-de-denuncias {
+	  grid-area: canal-de-denuncias;
+  }
+
+}
+
+
+
+/* grid-contenedor-logos-footer */
+
+@supports(display: grid ) {
+
+  .grid-contenedor-logos-footer {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-areas: "logo_gov_co logo_co";
+    column-gap: 20px;
+  }
+
+  @media screen and (min-width: 1200px) {
+    .grid-contenedor-logos-footer {
+      grid-template-columns: 1fr; 
+      grid-template-areas: "logo_gov_co"
+                           "logo_co";
+      column-gap: 0;
+	  gap: 15px;
+    }
+  }
+
+  .logo_gov_co {
+    grid-area: logo_gov_co;
+  }
+
+  .logo_co {
+    grid-area: logo_co;
+  }
+
+}
+

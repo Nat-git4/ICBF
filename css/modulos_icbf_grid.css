@@ -1,0 +1,62 @@
+
+/* grid principal de todos los modulos */
+@supports (display: grid){
+  .contenido{
+    display: grid;
+  }
+}
+/*Grid principal de navegación de módulos*/
+@supports (display: grid) {
+  .grid-contenedor-navegacion-modulos {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 16px;
+  }
+
+  /* Dos columnas en tablets */
+  @media screen and (min-width: 768px) {
+    .grid-contenedor-navegacion-modulos {
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 20px;
+    }
+  }
+
+  /* Tres columnas en desktop */
+@media screen and (min-width: 1200px) {
+  .grid-contenedor-navegacion-modulos {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+}
+
+/*Grid interno de cada módulo */
+@supports (display: grid) {
+  .grid-contenedor-modulo {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "imagen-modulo"
+      "titulo-modulo"
+      "descripcion-modulo";
+    gap: 8px;
+  }
+
+  .imagen-modulo {
+    grid-area: imagen-modulo;
+  }
+
+  .titulo-modulo {
+    grid-area: titulo-modulo;
+  }
+
+  .descripcion-modulo {
+    grid-area: descripcion-modulo;
+  }
+
+  /* Centrar contenido de cada área si lo deseas */
+  .grid-contenedor-modulo {
+    justify-items: center;
+    text-align: center;
+  }
+}
+}

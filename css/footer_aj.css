@@ -1,0 +1,76 @@
+
+/* franja-AJ */
+
+.franja-AJ {
+  background-color: #f2f2f2;
+  border-top: 0 solid #a80521;  /* Típico: 1px */
+}
+
+.contenedor-franja-AJ {
+  height: 100%;
+}
+
+.grid-contenedor-franja-AJ {
+  height: 100%;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.izquierda-panel-franja-AJ {
+  display: none;
+}
+
+.centro-franja-AJ {
+  height: 100%;
+}
+
+.derecha-panel-franja-AJ {
+  display: none;
+}
+
+.data-obra {
+  height: 100%;
+}
+
+.contenedor-data-obra {
+  height: 100%;
+  margin: 0 20px 15px 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .contenedor-data-obra {
+    margin: 0 30px 15px 30px
+  }
+}
+
+@media screen and (min-width: 1200px) { /* 1140px + 30px * 2 */
+  .contenedor-data-obra {
+    margin: 0;
+  }
+}
+
+.logo-aj-visible {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (min-width: 992px) {
+  .logo-aj-visible {
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+    padding-top: 20px; /* Hasta 20221017 40px */
+  }
+}
+
+.logo-aj-visible img {
+  width: 100px;
+}
+
+@media screen and (min-width: 768px) {
+  .logo-aj-visible img {
+    width: 95px;
+    margin-left: -10px;
+  }
+}
+
